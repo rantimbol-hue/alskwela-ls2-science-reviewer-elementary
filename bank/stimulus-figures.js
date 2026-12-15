@@ -1,4 +1,4 @@
-/* Science stimuli v4.1.2
+/* Science stimuli v4.1.3
    Original diagrams for the quiz and report, drawn from top-left coordinates.
    The star patterns are schematic renditions based on IAU OAE star charts.
    See the Elementary LS2 Science audit for the reference links. */
