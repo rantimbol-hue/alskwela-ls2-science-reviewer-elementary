@@ -1,4 +1,4 @@
-/* Science stimuli v4.1.3
+/* Science stimuli v4.1.4
    Original diagrams for the quiz and report, drawn from top-left coordinates.
    The star patterns are schematic renditions based on IAU OAE star charts.
    See the Elementary LS2 Science audit for the reference links. */
@@ -726,3 +726,26 @@ globalThis.ls2ScienceFigures = (() => {
     })],
   ]);
 })();
+
+// Retain the illustration (or text-only stimulus) used by pre-update snapshots.
+((figures)=>{
+  function register(id,height,stimulus,description,draw){
+    const old=figures.get(id);
+    figures.set(id,{width:320,height,description,previous:{stimulus,figure:old},draw:g=>draw(g,old)});
+  }
+  register('LS2S-ELEM-078',221,"A learner rubs both hands quickly and feels them becoming warm.","The same block slides down a ramp onto either smooth plastic or rough cloth. Release it without pushing. Measure how far it travels on the flat surface.",(g)=>{
+    g.box(0,0,320,221,"#eff6fa");
+    g.box(0,0,320,32,"#153456");
+    g.label("Same block • Same release point",10,22,15,true,"#ffffff");
+    g.path([[18,59],[18,101],[117,101]],{fill:"#90acc4",closed:true});
+    g.path([[36,67],[42.64,51.35],[67.49,61.9],[60.85,77.55]],{fill:"#af4420",closed:true});
+    g.box(116,101,191,8,"#407995");
+    g.label("Smooth plastic",138,92,14,true,"#153456");
+    g.path([[18,142],[18,184],[117,184]],{fill:"#90acc4",closed:true});
+    g.path([[36,150],[42.64,134.35],[67.49,144.9],[60.85,160.55]],{fill:"#af4420",closed:true});
+    g.box(116,184,191,8,"#8d5533");
+    g.label("Rough cloth",138,175,14,true,"#153456");
+    for(let x=118;x<305;x+=7)g.path([[x,184],[x+4,181]],{stroke:"#8d5533",weight:2});
+    g.label("Release without pushing. Measure on the flat.",9,212,13,false,"#153456");
+  });
+})(globalThis.ls2ScienceFigures);

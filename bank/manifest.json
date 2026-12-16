@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "app_id": "Elementary_LS2_Science",
-  "bank_version": "1.0.2",
+  "bank_version": "1.0.3",
   "trial_size": 30,
   "foundation_count": 90,
-  "foundation_sha256": "42f08e7ed9e133ded4a7a0c8456738bba6725cf8a5295d4172db8a572a30b31f",
+  "foundation_sha256": "469956f784554027a2cae287b5acb4fa05c8c8988f81a703602866dd0e990c3b",
   "foundation_sets": [
     "A",
     "B",
